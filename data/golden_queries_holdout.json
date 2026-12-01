@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "version": "v0.1-holdout",
+    "notice": "留出集：写完即冻结、不参与任何调参。用于检验同义词表是不是只在'自己出的题'上有效。"
+  },
+  "queries": [
+    {"id": "HO1", "type": "locate", "question": "桥墩浇筑完要过多久才能拆模板？", "expected": ["JTG/T F50-2011|8.2.1"]},
+    {"id": "HO2", "type": "locate", "question": "梁里箍筋最密能放到多大的间距？", "expected": ["JTG D62-2018|6.3.2"]},
+    {"id": "HO3", "type": "locate", "question": "地震时怎么防止梁从支座上掉下来？", "expected": ["JTG/T 3360-01-2018|6.1.1"]},
+    {"id": "HO4", "type": "locate", "question": "两种荷载等级各自用在什么等级的公路？", "expected": ["JTG D60-2015|4.1.1"]},
+    {"id": "HO5", "type": "locate", "question": "桥下要有车通过，净空留多少？", "expected": ["JTG D60-2015|4.3.1"]},
+    {"id": "HO6", "type": "locate", "question": "桩要打多深才够？", "expected": ["JTG D63-2007|5.1.1"]},
+    {"id": "HO7", "type": "locate", "question": "基础埋深有没有最低要求？", "expected": ["JTG D63-2007|4.2.1"]},
+    {"id": "HO8", "type": "locate", "question": "混凝土浇完要盖几天？", "expected": ["JTG/T F50-2011|8.1.1"]},
+    {"id": "HO9", "type": "locate", "question": "墩柱的箍筋在哪个区域要加密？", "expected": ["JTG/T 3360-01-2018|7.1.1"]},
+    {"id": "HO10", "type": "locate", "question": "预应力钢筋最多能拉到多少应力？", "expected": ["JTG D62-2018|8.1.1"]}
+  ]
+}

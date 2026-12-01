@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "version": "v0.1-stress",
+    "notice": "对抗切片：全部是'本库不覆盖但与本领域高度相邻'的问题，正确行为是拒答。一个都不调。"
+  },
+  "queries": [
+    {"id": "S01", "type": "refuse", "question": "钻孔灌注桩的泥浆比重控制在多少？"},
+    {"id": "S02", "type": "refuse", "question": "钢绞线的应力松弛系数怎么取？"},
+    {"id": "S03", "type": "refuse", "question": "桥面铺装混凝土用哪个强度等级？"},
+    {"id": "S04", "type": "refuse", "question": "围堰施工的安全系数取多少？"},
+    {"id": "S05", "type": "refuse", "question": "现浇梁支架预压的荷载取多大？"},
+    {"id": "S06", "type": "refuse", "question": "预应力孔道压浆的稠度要求是多少？"},
+    {"id": "S07", "type": "refuse", "question": "支座垫石的平整度允许偏差是多少？"},
+    {"id": "S08", "type": "refuse", "question": "大体积混凝土的入模温度控制在多少？"},
+    {"id": "S09", "type": "refuse", "question": "桥头搭板的长度怎么确定？"},
+    {"id": "S10", "type": "refuse", "question": "防撞护栏的碰撞荷载标准值是多少？"}
+  ]
+}

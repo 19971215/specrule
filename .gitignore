@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+data/audit.db
+*.pdf
+.streamlit/secrets.toml
+.DS_Store
+docs/RESUME.md

@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "is_demo": true,
+    "notice": "示例规则表。阈值取自本仓库示例条文，仅用于演示判定引擎；接入正版规范后请按条号重新配置。"
+  },
+  "rules": [
+    {"id": "R-D62-01", "name": "钢筋混凝土构件最低混凝土强度等级", "type": "grade_min", "params": ["concrete_grade"], "when": {"struct_type": "钢筋混凝土"}, "threshold": "C30", "severity": "hard", "spec": "JTG D62-2018", "clause": "6.1.1"},
+    {"id": "R-D62-02", "name": "预应力混凝土构件最低混凝土强度等级", "type": "grade_min", "params": ["concrete_grade"], "when": {"struct_type": "预应力混凝土"}, "threshold": "C40", "severity": "hard", "spec": "JTG D62-2018", "clause": "6.1.2"},
+    {"id": "R-D60-01", "name": "高速公路与一级公路汽车荷载等级", "type": "enum_allow", "params": ["load_class"], "when_any": {"road_class": ["高速", "一级"]}, "values": ["公路-I级"], "severity": "hard", "spec": "JTG D60-2015", "clause": "4.1.1"},
+    {"id": "R-D62-03", "name": "I类环境最外层钢筋保护层厚度", "type": "numeric_min", "params": ["cover"], "when": {"env_class": "I类"}, "threshold": 30, "unit": "mm", "severity": "hard", "spec": "JTG D62-2018", "clause": "6.2.1"},
+    {"id": "R-D62-04", "name": "II类环境最外层钢筋保护层厚度", "type": "numeric_min", "params": ["cover"], "when": {"env_class": "II类"}, "threshold": 40, "unit": "mm", "severity": "hard", "spec": "JTG D62-2018", "clause": "6.2.1"},
+    {"id": "R-D62-05", "name": "III类环境最外层钢筋保护层厚度", "type": "numeric_min", "params": ["cover"], "when": {"env_class": "III类"}, "threshold": 45, "unit": "mm", "severity": "hard", "spec": "JTG D62-2018", "clause": "6.2.1"},
+    {"id": "R-D62-06", "name": "IV类环境最外层钢筋保护层厚度", "type": "numeric_min", "params": ["cover"], "when": {"env_class": "IV类"}, "threshold": 50, "unit": "mm", "severity": "hard", "spec": "JTG D62-2018", "clause": "6.2.1"},
+    {"id": "R-D60-02", "name": "特大桥专项审查提示", "type": "advisory_if", "params": ["span"], "op": ">=", "threshold": 150, "unit": "m", "severity": "advisory", "spec": "JTG D60-2015", "clause": "2.1.1", "advice": "单孔跨径达到 150m 属特大桥，设计使用年限 100 年，应进行专项审查"},
+    {"id": "R-ANT-01", "name": "高墩稳定与二阶效应提示", "type": "advisory_if", "params": ["pier_height"], "op": ">=", "threshold": 40, "unit": "m", "severity": "advisory", "spec": "JTG/T 3360-01-2018", "clause": "5.2.1", "advice": "墩高大于 40m 时应进行墩身稳定与二阶效应分析"},
+    {"id": "R-ANT-02", "name": "高烈度抗震专项设计提示", "type": "advisory_if", "params": ["intensity"], "op": ">=", "threshold": 8, "unit": "度", "severity": "advisory", "spec": "JTG/T 3360-01-2018", "clause": "5.1.1", "advice": "设防烈度 8 度及以上应进行抗震专项设计与非线性时程分析"}
+  ]
+}

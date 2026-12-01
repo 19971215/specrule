@@ -1,0 +1,18 @@
+{
+  "meta": {
+    "version": "v0.1-hard",
+    "notice": "口语化改写切片：同一个知识点换成设计院新人的口头说法，用来暴露'措辞一变就检索不到'的真实短板。这一组不参与调参，只做如实汇报。"
+  },
+  "queries": [
+    {"id": "H01", "type": "locate", "question": "桥墩要修到多高才必须算稳定？", "expected": ["JTG/T 3360-01-2018|5.2.1"]},
+    {"id": "H02", "type": "locate", "question": "钢筋外面那层混凝土至少得留多厚？", "expected": ["JTG D62-2018|6.2.1"]},
+    {"id": "H03", "type": "locate", "question": "高速上的桥，汽车荷载按几级算？", "expected": ["JTG D60-2015|4.1.1"]},
+    {"id": "H04", "type": "locate", "question": "混凝土梁里最少要放多少钢筋？", "expected": ["JTG D62-2018|6.3.1"]},
+    {"id": "H05", "type": "locate", "question": "浇完混凝土要盖几天才能不管它？", "expected": ["JTG/T F50-2011|8.1.1"]},
+    {"id": "H06", "type": "locate", "question": "模板多久能拆下来？", "expected": ["JTG/T F50-2011|8.2.1"]},
+    {"id": "H07", "type": "locate", "question": "地震八度的话要额外做什么？", "expected": ["JTG/T 3360-01-2018|5.1.1"]},
+    {"id": "H08", "type": "locate", "question": "预应力钢筋最多能拉到多大应力？", "expected": ["JTG D62-2018|8.1.1"]},
+    {"id": "H09", "type": "locate", "question": "这座桥按跨径算大桥还是特大桥？", "expected": ["JTG D60-2015|2.1.1", "JTG B01-2014|3.0.1"]},
+    {"id": "H10", "type": "locate", "question": "裂缝最宽能容许多少？", "expected": ["JTG D62-2018|7.1.1"]}
+  ]
+}
